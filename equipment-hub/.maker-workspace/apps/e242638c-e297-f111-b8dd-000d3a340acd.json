@@ -1,0 +1,59 @@
+{
+  "id": "e242638c-e297-f111-b8dd-000d3a340acd",
+  "name": "equipmenthub",
+  "uniqueName": "eh_equipmenthub",
+  "description": "Manage equipment inventory, assignments and maintenance",
+  "siteMap": {
+    "areas": [
+      {
+        "id": "area_0",
+        "groups": [
+          {
+            "id": "group_0_0",
+            "title": "Main",
+            "subAreas": [
+              {
+                "id": "sub_0_0_0",
+                "title": "Equipment",
+                "type": "Entity",
+                "entity": "eh_equipment"
+              },
+              {
+                "id": "sub_0_0_1",
+                "title": "Overview",
+                "type": "GenPage",
+                "genPageId": "76e902f5-d823-4976-939f-739788f3b8a2"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bag": {
+      "a": [
+        [
+          "IntroducedVersion",
+          "7.0.0.0"
+        ]
+      ],
+      "c": []
+    }
+  },
+  "bag": {
+    "a": [
+      [
+        "sitemapId",
+        "f8eb2b14-90ee-4fd3-8f95-dec0f91de038"
+      ],
+      [
+        "sitemapName",
+        "equipmenthub"
+      ],
+      [
+        "sitemapNameUnique",
+        "eh_equipmenthub"
+      ]
+    ],
+    "c": []
+  }
+}

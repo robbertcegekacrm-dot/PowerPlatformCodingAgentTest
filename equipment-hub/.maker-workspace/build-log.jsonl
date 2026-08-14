@@ -1,0 +1,83 @@
+{"ts":"2026-08-14T13:14:48.245Z","event":"run-start","app":"equipmenthub","solution":"eh_equipmenthub","apply":true,"phases":["solution","data-model","sample-data"]}
+{"ts":"2026-08-14T13:14:51.519Z","event":"step","phase":"preflight","status":"collision","label":"solution 'eh_equipmenthub'","detail":"{\"appExists\":false,\"solutionExists\":true}"}
+{"ts":"2026-08-14T13:14:51.527Z","event":"step","phase":"solution","status":"start","label":"solution eh_equipmenthub","n":1,"total":9}
+{"ts":"2026-08-14T13:14:51.694Z","event":"step","phase":"solution","status":"ok","label":"solution eh_equipmenthub","n":1,"total":9}
+{"ts":"2026-08-14T13:14:53.123Z","event":"step","phase":"data-model","status":"skip","label":"table eh_equipment (exists — reuse)","n":2,"total":9}
+{"ts":"2026-08-14T13:14:53.308Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_name (exists)","n":3,"total":9}
+{"ts":"2026-08-14T13:14:53.309Z","event":"step","phase":"data-model","status":"start","label":"column eh_equipment.eh_equipment_serialnumber (Text)","n":4,"total":9}
+{"ts":"2026-08-14T13:15:05.229Z","event":"step","phase":"data-model","status":"ok","label":"column eh_equipment.eh_equipment_serialnumber (Text)","n":4,"total":9}
+{"ts":"2026-08-14T13:15:05.229Z","event":"step","phase":"data-model","status":"start","label":"column eh_equipment.eh_equipment_model (Text)","n":5,"total":9}
+{"ts":"2026-08-14T13:15:10.233Z","event":"step","phase":"data-model","status":"ok","label":"column eh_equipment.eh_equipment_model (Text)","n":5,"total":9}
+{"ts":"2026-08-14T13:15:10.233Z","event":"step","phase":"data-model","status":"start","label":"column eh_equipment.eh_equipment_purchasedate (DateTime)","n":6,"total":9}
+{"ts":"2026-08-14T13:15:14.159Z","event":"step","phase":"data-model","status":"ok","label":"column eh_equipment.eh_equipment_purchasedate (DateTime)","n":6,"total":9}
+{"ts":"2026-08-14T13:15:14.160Z","event":"step","phase":"data-model","status":"start","label":"column eh_equipment.eh_equipment_status (Choice)","n":7,"total":9}
+{"ts":"2026-08-14T13:15:19.378Z","event":"step","phase":"data-model","status":"ok","label":"column eh_equipment.eh_equipment_status (Choice)","n":7,"total":9}
+{"ts":"2026-08-14T13:15:19.378Z","event":"step","phase":"data-model","status":"start","label":"column eh_equipment.eh_equipment_location (Text)","n":8,"total":9}
+{"ts":"2026-08-14T13:15:25.078Z","event":"step","phase":"data-model","status":"ok","label":"column eh_equipment.eh_equipment_location (Text)","n":8,"total":9}
+{"ts":"2026-08-14T13:15:25.079Z","event":"step","phase":"data-model","status":"start","label":"column eh_equipment.eh_equipment_notes (Memo)","n":9,"total":9}
+{"ts":"2026-08-14T13:15:35.571Z","event":"step","phase":"data-model","status":"ok","label":"column eh_equipment.eh_equipment_notes (Memo)","n":9,"total":9}
+{"ts":"2026-08-14T13:15:35.572Z","event":"run-end","status":"complete","ok":7,"skip":2,"error":0,"appId":null}
+{"ts":"2026-08-14T13:16:54.436Z","event":"run-start","app":"equipmenthub","solution":"eh_equipmenthub","apply":true,"phases":["solution","data-model","sample-data","web-resources","views","charts","forms","commands","dashboards","app-shell","pages","ai-features","security","publish"]}
+{"ts":"2026-08-14T13:16:57.155Z","event":"step","phase":"preflight","status":"collision","label":"solution 'eh_equipmenthub'","detail":"{\"appExists\":false,\"solutionExists\":true}"}
+{"ts":"2026-08-14T13:16:57.169Z","event":"step","phase":"solution","status":"start","label":"solution eh_equipmenthub","n":1,"total":17}
+{"ts":"2026-08-14T13:16:57.398Z","event":"step","phase":"solution","status":"ok","label":"solution eh_equipmenthub","n":1,"total":17}
+{"ts":"2026-08-14T13:16:58.937Z","event":"step","phase":"data-model","status":"skip","label":"table eh_equipment (exists — reuse)","n":2,"total":17}
+{"ts":"2026-08-14T13:16:59.129Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_name (exists)","n":3,"total":17}
+{"ts":"2026-08-14T13:16:59.130Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_serialnumber (exists)","n":4,"total":17}
+{"ts":"2026-08-14T13:16:59.130Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_model (exists)","n":5,"total":17}
+{"ts":"2026-08-14T13:16:59.131Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_purchasedate (exists)","n":6,"total":17}
+{"ts":"2026-08-14T13:16:59.131Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_status (exists)","n":7,"total":17}
+{"ts":"2026-08-14T13:16:59.131Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_location (exists)","n":8,"total":17}
+{"ts":"2026-08-14T13:16:59.132Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_notes (exists)","n":9,"total":17}
+{"ts":"2026-08-14T13:16:59.133Z","event":"step","phase":"views","status":"start","label":"enrich default views for eh_equipment","n":10,"total":17}
+{"ts":"2026-08-14T13:17:44.480Z","event":"step","phase":"views","status":"ok","label":"enrich default views for eh_equipment","n":10,"total":17}
+{"ts":"2026-08-14T13:17:45.883Z","event":"step","phase":"app-shell","status":"start","label":"app icon (generated) eh_equipmenthub_icon","n":11,"total":17}
+{"ts":"2026-08-14T13:17:55.107Z","event":"step","phase":"app-shell","status":"ok","label":"app icon (generated) eh_equipmenthub_icon","n":11,"total":17}
+{"ts":"2026-08-14T13:17:55.108Z","event":"step","phase":"app-shell","status":"start","label":"app \"equipmenthub\"","n":12,"total":17}
+{"ts":"2026-08-14T13:18:44.448Z","event":"step","phase":"app-shell","status":"ok","label":"app \"equipmenthub\"","n":12,"total":17}
+{"ts":"2026-08-14T13:18:48.776Z","event":"step","phase":"pages","status":"start","label":"page \"Inventory Overview\"","n":13,"total":17}
+{"ts":"2026-08-14T13:20:01.944Z","event":"step","phase":"pages","status":"ok","label":"page \"Inventory Overview\"","n":13,"total":17}
+{"ts":"2026-08-14T13:20:01.944Z","event":"step","phase":"pages","status":"start","label":"page manifest eh_equipmenthub_pagemanifest","n":14,"total":17}
+{"ts":"2026-08-14T13:20:02.202Z","event":"step","phase":"pages","status":"ok","label":"page manifest eh_equipmenthub_pagemanifest","n":14,"total":17}
+{"ts":"2026-08-14T13:20:02.202Z","event":"step","phase":"pages","status":"start","label":"finalize sitemap (genpage subareas)","n":15,"total":17}
+{"ts":"2026-08-14T13:20:21.022Z","event":"step","phase":"pages","status":"ok","label":"finalize sitemap (genpage subareas)","n":15,"total":17}
+{"ts":"2026-08-14T13:20:21.023Z","event":"step","phase":"security","status":"start","label":"security role \"Equipment Manager\"","n":16,"total":17}
+{"ts":"2026-08-14T13:20:35.036Z","event":"step","phase":"security","status":"ok","label":"security role \"Equipment Manager\"","n":16,"total":17}
+{"ts":"2026-08-14T13:20:35.038Z","event":"step","phase":"publish","status":"start","label":"publish customizations","n":17,"total":17}
+{"ts":"2026-08-14T13:20:42.815Z","event":"step","phase":"publish","status":"ok","label":"publish customizations","n":17,"total":17}
+{"ts":"2026-08-14T13:20:49.321Z","event":"step","phase":"verify","status":"ok","label":"verify 12/12 present"}
+{"ts":"2026-08-14T13:20:49.322Z","event":"run-end","status":"complete","ok":9,"skip":8,"error":0,"appId":"e242638c-e297-f111-b8dd-000d3a340acd","verify":"pass"}
+{"ts":"2026-08-14T13:24:59.794Z","event":"run-start","app":"equipmenthub","solution":"eh_equipmenthub","apply":true,"phases":["solution","data-model","sample-data","web-resources","views","charts","forms","commands","dashboards","app-shell","pages","ai-features","security","publish"]}
+{"ts":"2026-08-14T13:25:05.041Z","event":"step","phase":"preflight","status":"collision","label":"app 'eh_equipmenthub' and solution 'eh_equipmenthub'","detail":"{\"appExists\":true,\"solutionExists\":true}"}
+{"ts":"2026-08-14T13:25:05.049Z","event":"step","phase":"solution","status":"start","label":"solution eh_equipmenthub","n":1,"total":20}
+{"ts":"2026-08-14T13:25:05.214Z","event":"step","phase":"solution","status":"ok","label":"solution eh_equipmenthub","n":1,"total":20}
+{"ts":"2026-08-14T13:25:06.859Z","event":"step","phase":"data-model","status":"skip","label":"table eh_equipment (exists — reuse)","n":2,"total":20}
+{"ts":"2026-08-14T13:25:07.042Z","event":"step","phase":"data-model","status":"start","label":"enable quick create on eh_equipment","n":3,"total":20}
+{"ts":"2026-08-14T13:25:18.121Z","event":"step","phase":"data-model","status":"ok","label":"enable quick create on eh_equipment","n":3,"total":20}
+{"ts":"2026-08-14T13:25:18.121Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_name (exists)","n":4,"total":20}
+{"ts":"2026-08-14T13:25:18.126Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_serialnumber (exists)","n":5,"total":20}
+{"ts":"2026-08-14T13:25:18.126Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_model (exists)","n":6,"total":20}
+{"ts":"2026-08-14T13:25:18.126Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_purchasedate (exists)","n":7,"total":20}
+{"ts":"2026-08-14T13:25:18.126Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_status (exists)","n":8,"total":20}
+{"ts":"2026-08-14T13:25:18.126Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_location (exists)","n":9,"total":20}
+{"ts":"2026-08-14T13:25:18.127Z","event":"step","phase":"data-model","status":"skip","label":"column eh_equipment.eh_equipment_notes (exists)","n":10,"total":20}
+{"ts":"2026-08-14T13:25:18.129Z","event":"step","phase":"views","status":"start","label":"enrich default views for eh_equipment","n":11,"total":20}
+{"ts":"2026-08-14T13:25:40.209Z","event":"step","phase":"views","status":"ok","label":"enrich default views for eh_equipment","n":11,"total":20}
+{"ts":"2026-08-14T13:25:40.211Z","event":"step","phase":"forms","status":"start","label":"form \"Equipment\"","n":12,"total":20}
+{"ts":"2026-08-14T13:25:40.211Z","event":"step","phase":"forms","status":"start","label":"form \"Equipment Quick Create\"","n":13,"total":20}
+{"ts":"2026-08-14T13:25:44.392Z","event":"step","phase":"forms","status":"ok","label":"form \"Equipment\"","n":12,"total":20}
+{"ts":"2026-08-14T13:25:44.447Z","event":"step","phase":"forms","status":"ok","label":"form \"Equipment Quick Create\"","n":13,"total":20}
+{"ts":"2026-08-14T13:25:45.806Z","event":"step","phase":"app-shell","status":"start","label":"app \"equipmenthub\"","n":14,"total":20}
+{"ts":"2026-08-14T13:25:47.242Z","event":"step","phase":"app-shell","status":"ok","label":"app \"equipmenthub\"","n":14,"total":20}
+{"ts":"2026-08-14T13:26:05.368Z","event":"step","phase":"pages","status":"start","label":"page \"Inventory Overview\"","n":15,"total":20}
+{"ts":"2026-08-14T13:26:39.963Z","event":"step","phase":"pages","status":"ok","label":"page \"Inventory Overview\"","n":15,"total":20}
+{"ts":"2026-08-14T13:26:39.963Z","event":"step","phase":"pages","status":"start","label":"page manifest eh_equipmenthub_pagemanifest","n":16,"total":20}
+{"ts":"2026-08-14T13:26:40.225Z","event":"step","phase":"pages","status":"ok","label":"page manifest eh_equipmenthub_pagemanifest","n":16,"total":20}
+{"ts":"2026-08-14T13:26:40.225Z","event":"step","phase":"pages","status":"start","label":"finalize sitemap (genpage subareas)","n":17,"total":20}
+{"ts":"2026-08-14T13:27:02.027Z","event":"step","phase":"pages","status":"ok","label":"finalize sitemap (genpage subareas)","n":17,"total":20}
+{"ts":"2026-08-14T13:27:02.028Z","event":"step","phase":"security","status":"start","label":"security role \"Equipment Manager\"","n":18,"total":20}
+{"ts":"2026-08-14T13:27:06.357Z","event":"step","phase":"security","status":"ok","label":"security role \"Equipment Manager\"","n":18,"total":20}
+{"ts":"2026-08-14T13:27:06.357Z","event":"step","phase":"publish","status":"start","label":"publish customizations","n":19,"total":20}
+{"ts":"2026-08-14T13:27:26.210Z","event":"step","phase":"publish","status":"ok","label":"publish customizations","n":19,"total":20}
+{"ts":"2026-08-14T13:27:34.083Z","event":"step","phase":"verify","status":"ok","label":"verify 14/14 present"}
+{"ts":"2026-08-14T13:27:34.084Z","event":"run-end","status":"complete","ok":11,"skip":8,"error":0,"appId":"e242638c-e297-f111-b8dd-000d3a340acd","verify":"pass"}

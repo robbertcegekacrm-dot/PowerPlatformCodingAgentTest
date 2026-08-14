@@ -1,0 +1,11 @@
+{
+  "name": "Power Platform Agent Environment",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:1-22",
+  "features": {
+    "ghcr.io/devcontainers/features/dotnet:2": {
+      "version": "10.0"
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "echo 'Environment ready. Run: pac auth create --url <your-env-url> --deviceCode  and  az login --use-device-code'"
+}

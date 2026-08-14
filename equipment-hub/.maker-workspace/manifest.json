@@ -1,0 +1,41 @@
+{
+  "instanceUrl": "https://cegekapowerstudios.crm.dynamics.com/",
+  "createdAt": "2026-08-14T13:14:48.244Z",
+  "artifacts": [
+    {
+      "type": "view",
+      "id": "6bbfcea3-d897-4158-a496-895e214ba8ec",
+      "name": "Inactive Equipments",
+      "entityLogicalName": "eh_equipment",
+      "isDirty": false
+    },
+    {
+      "type": "view",
+      "id": "523d3942-13a6-47b8-9699-ff5f2487fe83",
+      "name": "Active Equipments",
+      "entityLogicalName": "eh_equipment",
+      "isDirty": false
+    },
+    {
+      "type": "app",
+      "id": "e242638c-e297-f111-b8dd-000d3a340acd",
+      "name": "equipmenthub",
+      "isDirty": false
+    },
+    {
+      "type": "form",
+      "id": "4a6b24a1-e397-f111-b8dd-000d3a340acd",
+      "name": "Equipment Quick Create",
+      "entityLogicalName": "eh_equipment",
+      "isDirty": false
+    },
+    {
+      "type": "form",
+      "id": "376b24a1-e397-f111-b8dd-000d3a340acd",
+      "name": "Equipment",
+      "entityLogicalName": "eh_equipment",
+      "isDirty": false
+    }
+  ],
+  "schemaVersion": 1
+}

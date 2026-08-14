@@ -1,0 +1,419 @@
+{
+  "logicalName": "eh_equipment",
+  "schemaName": "eh_equipment",
+  "displayName": "Equipment",
+  "entitySetName": "eh_equipments",
+  "primaryNameAttribute": "eh_equipment_name",
+  "primaryIdAttribute": "eh_equipmentid",
+  "isCustomEntity": true,
+  "attributes": [
+    {
+      "logicalName": "createdby",
+      "displayName": "Created By",
+      "attributeType": "Lookup",
+      "isCustomAttribute": false,
+      "targets": [
+        "systemuser"
+      ]
+    },
+    {
+      "logicalName": "createdbyname",
+      "displayName": "",
+      "attributeType": "String",
+      "isCustomAttribute": false,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "createdbyyominame",
+      "displayName": "",
+      "attributeType": "String",
+      "isCustomAttribute": false,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "createdon",
+      "displayName": "Created On",
+      "attributeType": "DateTime",
+      "isCustomAttribute": false
+    },
+    {
+      "logicalName": "createdonbehalfby",
+      "displayName": "Created By (Delegate)",
+      "attributeType": "Lookup",
+      "isCustomAttribute": false,
+      "targets": [
+        "systemuser"
+      ]
+    },
+    {
+      "logicalName": "createdonbehalfbyname",
+      "displayName": "",
+      "attributeType": "String",
+      "isCustomAttribute": false,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "createdonbehalfbyyominame",
+      "displayName": "",
+      "attributeType": "String",
+      "isCustomAttribute": false,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "eh_equipment_location",
+      "displayName": "Location",
+      "attributeType": "String",
+      "isCustomAttribute": true,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "eh_equipment_model",
+      "displayName": "Model",
+      "attributeType": "String",
+      "isCustomAttribute": true,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "eh_equipment_name",
+      "displayName": "Name",
+      "attributeType": "String",
+      "isCustomAttribute": true,
+      "maxLength": 850
+    },
+    {
+      "logicalName": "eh_equipment_notes",
+      "displayName": "Notes",
+      "attributeType": "Memo",
+      "isCustomAttribute": true
+    },
+    {
+      "logicalName": "eh_equipment_purchasedate",
+      "displayName": "Purchase Date",
+      "attributeType": "DateTime",
+      "isCustomAttribute": true
+    },
+    {
+      "logicalName": "eh_equipment_serialnumber",
+      "displayName": "Serial Number",
+      "attributeType": "String",
+      "isCustomAttribute": true,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "eh_equipment_status",
+      "displayName": "Status",
+      "attributeType": "Picklist",
+      "isCustomAttribute": true,
+      "options": [
+        {
+          "value": 100000000,
+          "label": "Available"
+        },
+        {
+          "value": 100000001,
+          "label": "In Use"
+        },
+        {
+          "value": 100000002,
+          "label": "Under Repair"
+        },
+        {
+          "value": 100000003,
+          "label": "Retired"
+        }
+      ]
+    },
+    {
+      "logicalName": "eh_equipment_statusname",
+      "displayName": "",
+      "attributeType": "Virtual",
+      "isCustomAttribute": true
+    },
+    {
+      "logicalName": "eh_equipmentid",
+      "displayName": "Equipment",
+      "attributeType": "Uniqueidentifier",
+      "isCustomAttribute": false
+    },
+    {
+      "logicalName": "importsequencenumber",
+      "displayName": "Import Sequence Number",
+      "attributeType": "Integer",
+      "isCustomAttribute": false
+    },
+    {
+      "logicalName": "modifiedby",
+      "displayName": "Modified By",
+      "attributeType": "Lookup",
+      "isCustomAttribute": false,
+      "targets": [
+        "systemuser"
+      ]
+    },
+    {
+      "logicalName": "modifiedbyname",
+      "displayName": "",
+      "attributeType": "String",
+      "isCustomAttribute": false,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "modifiedbyyominame",
+      "displayName": "",
+      "attributeType": "String",
+      "isCustomAttribute": false,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "modifiedon",
+      "displayName": "Modified On",
+      "attributeType": "DateTime",
+      "isCustomAttribute": false
+    },
+    {
+      "logicalName": "modifiedonbehalfby",
+      "displayName": "Modified By (Delegate)",
+      "attributeType": "Lookup",
+      "isCustomAttribute": false,
+      "targets": [
+        "systemuser"
+      ]
+    },
+    {
+      "logicalName": "modifiedonbehalfbyname",
+      "displayName": "",
+      "attributeType": "String",
+      "isCustomAttribute": false,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "modifiedonbehalfbyyominame",
+      "displayName": "",
+      "attributeType": "String",
+      "isCustomAttribute": false,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "overriddencreatedon",
+      "displayName": "Record Created On",
+      "attributeType": "DateTime",
+      "isCustomAttribute": false
+    },
+    {
+      "logicalName": "ownerid",
+      "displayName": "Owner",
+      "attributeType": "Owner",
+      "isCustomAttribute": false,
+      "targets": [
+        "systemuser",
+        "team"
+      ]
+    },
+    {
+      "logicalName": "owneridname",
+      "displayName": "",
+      "attributeType": "String",
+      "isCustomAttribute": false,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "owneridtype",
+      "displayName": "",
+      "attributeType": "EntityName",
+      "isCustomAttribute": false
+    },
+    {
+      "logicalName": "owneridyominame",
+      "displayName": "",
+      "attributeType": "String",
+      "isCustomAttribute": false,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "owningbusinessunit",
+      "displayName": "Owning Business Unit",
+      "attributeType": "Lookup",
+      "isCustomAttribute": false,
+      "targets": [
+        "businessunit"
+      ]
+    },
+    {
+      "logicalName": "owningbusinessunitname",
+      "displayName": "",
+      "attributeType": "String",
+      "isCustomAttribute": false,
+      "maxLength": 100
+    },
+    {
+      "logicalName": "owningteam",
+      "displayName": "Owning Team",
+      "attributeType": "Lookup",
+      "isCustomAttribute": false,
+      "targets": [
+        "team"
+      ]
+    },
+    {
+      "logicalName": "owninguser",
+      "displayName": "Owning User",
+      "attributeType": "Lookup",
+      "isCustomAttribute": false,
+      "targets": [
+        "systemuser"
+      ]
+    },
+    {
+      "logicalName": "statecode",
+      "displayName": "Status",
+      "attributeType": "State",
+      "isCustomAttribute": false
+    },
+    {
+      "logicalName": "statecodename",
+      "displayName": "",
+      "attributeType": "Virtual",
+      "isCustomAttribute": false
+    },
+    {
+      "logicalName": "statuscode",
+      "displayName": "Status Reason",
+      "attributeType": "Status",
+      "isCustomAttribute": false
+    },
+    {
+      "logicalName": "statuscodename",
+      "displayName": "",
+      "attributeType": "Virtual",
+      "isCustomAttribute": false
+    },
+    {
+      "logicalName": "timezoneruleversionnumber",
+      "displayName": "Time Zone Rule Version Number",
+      "attributeType": "Integer",
+      "isCustomAttribute": false
+    },
+    {
+      "logicalName": "utcconversiontimezonecode",
+      "displayName": "UTC Conversion Time Zone Code",
+      "attributeType": "Integer",
+      "isCustomAttribute": false
+    },
+    {
+      "logicalName": "versionnumber",
+      "displayName": "Version Number",
+      "attributeType": "BigInt",
+      "isCustomAttribute": false
+    }
+  ],
+  "relationships": [
+    {
+      "schemaName": "eh_equipment_DuplicateMatchingRecord",
+      "type": "OneToMany",
+      "relatedEntity": "duplicaterecord",
+      "relatedAttribute": "duplicaterecordid"
+    },
+    {
+      "schemaName": "eh_equipment_UserEntityInstanceDatas",
+      "type": "OneToMany",
+      "relatedEntity": "userentityinstancedata",
+      "relatedAttribute": "objectid"
+    },
+    {
+      "schemaName": "eh_equipment_MailboxTrackingFolders",
+      "type": "OneToMany",
+      "relatedEntity": "mailboxtrackingfolder",
+      "relatedAttribute": "regardingobjectid"
+    },
+    {
+      "schemaName": "eh_equipment_AsyncOperations",
+      "type": "OneToMany",
+      "relatedEntity": "asyncoperation",
+      "relatedAttribute": "regardingobjectid"
+    },
+    {
+      "schemaName": "eh_equipment_BulkDeleteFailures",
+      "type": "OneToMany",
+      "relatedEntity": "bulkdeletefailure",
+      "relatedAttribute": "regardingobjectid"
+    },
+    {
+      "schemaName": "eh_equipment_SyncErrors",
+      "type": "OneToMany",
+      "relatedEntity": "syncerror",
+      "relatedAttribute": "regardingobjectid"
+    },
+    {
+      "schemaName": "eh_equipment_DuplicateBaseRecord",
+      "type": "OneToMany",
+      "relatedEntity": "duplicaterecord",
+      "relatedAttribute": "baserecordid"
+    },
+    {
+      "schemaName": "eh_equipment_ProcessSession",
+      "type": "OneToMany",
+      "relatedEntity": "processsession",
+      "relatedAttribute": "regardingobjectid"
+    },
+    {
+      "schemaName": "eh_equipment_DeletedItemReferences",
+      "type": "OneToMany",
+      "relatedEntity": "deleteditemreference",
+      "relatedAttribute": "deletedobject"
+    },
+    {
+      "schemaName": "eh_equipment_PrincipalObjectAttributeAccesses",
+      "type": "OneToMany",
+      "relatedEntity": "principalobjectattributeaccess",
+      "relatedAttribute": "objectid"
+    },
+    {
+      "schemaName": "team_eh_equipment",
+      "type": "ManyToOne",
+      "relatedEntity": "team",
+      "relatedAttribute": "teamid"
+    },
+    {
+      "schemaName": "user_eh_equipment",
+      "type": "ManyToOne",
+      "relatedEntity": "systemuser",
+      "relatedAttribute": "systemuserid"
+    },
+    {
+      "schemaName": "lk_eh_equipment_createdonbehalfby",
+      "type": "ManyToOne",
+      "relatedEntity": "systemuser",
+      "relatedAttribute": "systemuserid"
+    },
+    {
+      "schemaName": "lk_eh_equipment_modifiedby",
+      "type": "ManyToOne",
+      "relatedEntity": "systemuser",
+      "relatedAttribute": "systemuserid"
+    },
+    {
+      "schemaName": "business_unit_eh_equipment",
+      "type": "ManyToOne",
+      "relatedEntity": "businessunit",
+      "relatedAttribute": "businessunitid"
+    },
+    {
+      "schemaName": "owner_eh_equipment",
+      "type": "ManyToOne",
+      "relatedEntity": "owner",
+      "relatedAttribute": "ownerid"
+    },
+    {
+      "schemaName": "lk_eh_equipment_createdby",
+      "type": "ManyToOne",
+      "relatedEntity": "systemuser",
+      "relatedAttribute": "systemuserid"
+    },
+    {
+      "schemaName": "lk_eh_equipment_modifiedonbehalfby",
+      "type": "ManyToOne",
+      "relatedEntity": "systemuser",
+      "relatedAttribute": "systemuserid"
+    }
+  ]
+}

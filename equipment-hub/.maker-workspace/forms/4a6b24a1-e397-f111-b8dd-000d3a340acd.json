@@ -1,0 +1,166 @@
+{
+  "id": "4a6b24a1-e397-f111-b8dd-000d3a340acd",
+  "name": "Equipment Quick Create",
+  "entityLogicalName": "eh_equipment",
+  "formType": "QuickCreate",
+  "status": "Active",
+  "tabs": [
+    {
+      "name": "tab_general",
+      "label": "General",
+      "expanded": true,
+      "visible": true,
+      "columns": [
+        {
+          "width": "100%",
+          "sections": [
+            {
+              "name": "section_general",
+              "label": "General",
+              "visible": true,
+              "showLabel": false,
+              "columns": 1,
+              "rows": [
+                {
+                  "cells": [
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_name",
+                        "isRequired": true,
+                        "id": "275e5ddb-71a2-47ee-a20d-5d3857e829df"
+                      },
+                      "id": "5f4e9034-12e0-40d2-bcd4-7589044db797"
+                    }
+                  ],
+                  "id": "c0360907-b78c-4c97-b3ca-0206b32c0d03"
+                },
+                {
+                  "cells": [
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_name",
+                        "isRequired": true,
+                        "id": "16077653-dc22-4649-8683-1c0643429ca2"
+                      },
+                      "id": "178d6963-f94c-41b2-9203-4a5e58247f09"
+                    }
+                  ],
+                  "id": "b179b090-28f9-4e59-ab94-d38f78b7ee94"
+                },
+                {
+                  "cells": [
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_serialnumber",
+                        "isRequired": true,
+                        "id": "303ddf38-6d2a-47ad-8b6c-adb8c33881c8"
+                      },
+                      "id": "13f6948d-eef7-4264-98b6-19bac7856b57"
+                    }
+                  ],
+                  "id": "cec5e9bc-935c-4cf9-9df8-052e4773a734"
+                },
+                {
+                  "cells": [
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_model",
+                        "id": "cf33b9cd-805f-4dbd-b801-02a0ea01f0ca"
+                      },
+                      "id": "8d690790-5eeb-40e8-8afb-76598ff19f4a"
+                    }
+                  ],
+                  "id": "06561ed7-e77d-49b0-a49e-09556eed5da3"
+                },
+                {
+                  "cells": [
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_purchasedate",
+                        "id": "2118870f-b927-40b6-b93f-a227e247df8c"
+                      },
+                      "id": "695f2735-3986-4ae0-8dc1-6c6f6aa5275a"
+                    }
+                  ],
+                  "id": "79ac61ff-ae60-4965-8c14-79ada50d1e00"
+                },
+                {
+                  "cells": [
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_status",
+                        "id": "ceecc9cc-6cfc-48fb-8025-74d1d22bba00"
+                      },
+                      "id": "66bfe87b-212d-4cfa-8774-d9775fe97e37"
+                    }
+                  ],
+                  "id": "16f661c3-66f2-403b-a2d0-6df5d9eeabde"
+                },
+                {
+                  "cells": [
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_location",
+                        "id": "212c1c5d-7f9f-4200-bdbf-4fb5e76f6ec8"
+                      },
+                      "id": "c741ffcc-f269-4dac-b05a-84f61e6f5e1e"
+                    }
+                  ],
+                  "id": "15416bfe-6740-4c0e-a680-1c3a9e9485ad"
+                },
+                {
+                  "cells": [
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_notes",
+                        "id": "17a0c1ae-0da4-4f4d-bb20-4981822b7407"
+                      },
+                      "id": "c924afb8-341a-4114-8996-8aa7f43ec1d6"
+                    }
+                  ],
+                  "id": "c88e83c0-f6b7-4cb1-b324-2b55c24ecf7b"
+                }
+              ],
+              "id": "9f89decc-e75b-4617-bf4e-8f81579efb7f"
+            }
+          ],
+          "id": "c0b24d67-f43e-464a-945c-db58a9bcff54"
+        }
+      ],
+      "id": "6a438745-36a1-4590-9724-4328b5d4ebaf"
+    }
+  ],
+  "bag": {
+    "a": [],
+    "c": [
+      {
+        "i": 1,
+        "node": {
+          "n": "DisplayConditions",
+          "a": [
+            [
+              "Order",
+              "0"
+            ],
+            [
+              "FallbackForm",
+              "true"
+            ]
+          ],
+          "c": [
+            {
+              "n": "Everyone",
+              "a": [],
+              "c": []
+            }
+          ]
+        }
+      }
+    ],
+    "w": {
+      "n": "tabs",
+      "a": [],
+      "c": []
+    }
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "id": "6bbfcea3-d897-4158-a496-895e214ba8ec",
+  "name": "Inactive Equipments",
+  "description": "",
+  "entityLogicalName": "eh_equipment",
+  "queryType": 0,
+  "isDefault": false,
+  "columns": [
+    {
+      "name": "eh_equipment_name",
+      "width": 300,
+      "order": 0
+    },
+    {
+      "name": "eh_equipment_serialnumber",
+      "width": 150,
+      "order": 1
+    },
+    {
+      "name": "eh_equipment_model",
+      "width": 150,
+      "order": 2
+    },
+    {
+      "name": "eh_equipment_purchasedate",
+      "width": 150,
+      "order": 3
+    },
+    {
+      "name": "eh_equipment_status",
+      "width": 150,
+      "order": 4
+    },
+    {
+      "name": "eh_equipment_location",
+      "width": 150,
+      "order": 5
+    }
+  ],
+  "filters": {
+    "type": "and",
+    "conditions": [
+      {
+        "attribute": "statecode",
+        "operator": "eq",
+        "value": "1"
+      }
+    ],
+    "groups": []
+  },
+  "sort": [
+    {
+      "attribute": "eh_equipment_name",
+      "descending": false
+    }
+  ],
+  "fetchBag": {
+    "a": [
+      [
+        "version",
+        "1.0"
+      ],
+      [
+        "mapping",
+        "logical"
+      ],
+      [
+        "savedqueryid",
+        "6BBFCEA3-D897-4158-A496-895E214BA8EC"
+      ]
+    ],
+    "c": [
+      {
+        "i": 0,
+        "node": {
+          "n": "entity",
+          "a": [
+            [
+              "name",
+              "eh_equipment"
+            ]
+          ],
+          "c": [
+            {
+              "n": "attribute",
+              "a": [
+                [
+                  "name",
+                  "eh_equipmentid"
+                ]
+              ],
+              "c": []
+            },
+            {
+              "n": "attribute",
+              "a": [
+                [
+                  "name",
+                  "eh_equipment_name"
+                ]
+              ],
+              "c": []
+            },
+            {
+              "n": "attribute",
+              "a": [
+                [
+                  "name",
+                  "eh_equipment_serialnumber"
+                ]
+              ],
+              "c": []
+            },
+            {
+              "n": "attribute",
+              "a": [
+                [
+                  "name",
+                  "eh_equipment_model"
+                ]
+              ],
+              "c": []
+            },
+            {
+              "n": "attribute",
+              "a": [
+                [
+                  "name",
+                  "eh_equipment_purchasedate"
+                ]
+              ],
+              "c": []
+            },
+            {
+              "n": "attribute",
+              "a": [
+                [
+                  "name",
+                  "eh_equipment_status"
+                ]
+              ],
+              "c": []
+            },
+            {
+              "n": "attribute",
+              "a": [
+                [
+                  "name",
+                  "eh_equipment_location"
+                ]
+              ],
+              "c": []
+            },
+            {
+              "n": "order",
+              "a": [
+                [
+                  "attribute",
+                  "eh_equipment_name"
+                ],
+                [
+                  "descending",
+                  "false"
+                ]
+              ],
+              "c": []
+            },
+            {
+              "n": "filter",
+              "a": [
+                [
+                  "type",
+                  "and"
+                ]
+              ],
+              "c": [
+                {
+                  "n": "condition",
+                  "a": [
+                    [
+                      "attribute",
+                      "statecode"
+                    ],
+                    [
+                      "operator",
+                      "eq"
+                    ],
+                    [
+                      "value",
+                      "1"
+                    ]
+                  ],
+                  "c": []
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "layoutBag": {
+    "a": [
+      [
+        "name",
+        "resultset"
+      ],
+      [
+        "object",
+        "11790"
+      ],
+      [
+        "jump",
+        "eh_equipment_name"
+      ],
+      [
+        "select",
+        "1"
+      ],
+      [
+        "icon",
+        "1"
+      ],
+      [
+        "preview",
+        "1"
+      ]
+    ],
+    "c": [
+      {
+        "i": 0,
+        "node": {
+          "n": "row",
+          "a": [
+            [
+              "name",
+              "result"
+            ],
+            [
+              "id",
+              "eh_equipmentid"
+            ]
+          ],
+          "c": [
+            {
+              "n": "cell",
+              "a": [
+                [
+                  "name",
+                  "eh_equipment_name"
+                ],
+                [
+                  "width",
+                  "300"
+                ]
+              ],
+              "c": []
+            },
+            {
+              "n": "cell",
+              "a": [
+                [
+                  "name",
+                  "eh_equipment_serialnumber"
+                ],
+                [
+                  "width",
+                  "150"
+                ]
+              ],
+              "c": []
+            },
+            {
+              "n": "cell",
+              "a": [
+                [
+                  "name",
+                  "eh_equipment_model"
+                ],
+                [
+                  "width",
+                  "150"
+                ]
+              ],
+              "c": []
+            },
+            {
+              "n": "cell",
+              "a": [
+                [
+                  "name",
+                  "eh_equipment_purchasedate"
+                ],
+                [
+                  "width",
+                  "150"
+                ]
+              ],
+              "c": []
+            },
+            {
+              "n": "cell",
+              "a": [
+                [
+                  "name",
+                  "eh_equipment_status"
+                ],
+                [
+                  "width",
+                  "150"
+                ]
+              ],
+              "c": []
+            },
+            {
+              "n": "cell",
+              "a": [
+                [
+                  "name",
+                  "eh_equipment_location"
+                ],
+                [
+                  "width",
+                  "150"
+                ]
+              ],
+              "c": []
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

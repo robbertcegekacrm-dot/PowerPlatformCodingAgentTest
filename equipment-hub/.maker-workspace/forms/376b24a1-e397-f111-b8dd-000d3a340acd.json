@@ -1,0 +1,458 @@
+{
+  "id": "376b24a1-e397-f111-b8dd-000d3a340acd",
+  "name": "Equipment",
+  "entityLogicalName": "eh_equipment",
+  "formType": "Main",
+  "status": "Active",
+  "tabs": [
+    {
+      "name": "tab_0",
+      "label": "General",
+      "expanded": true,
+      "visible": true,
+      "columns": [
+        {
+          "width": "100%",
+          "sections": [
+            {
+              "name": "section_0_0",
+              "label": "Details",
+              "visible": true,
+              "showLabel": true,
+              "columns": 2,
+              "rows": [
+                {
+                  "cells": [
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_name",
+                        "isRequired": true,
+                        "id": "7baf58c5-c684-4220-83fc-54ce5807b91a"
+                      },
+                      "id": "29b26dca-8f6c-478f-a817-2bfb9d4d492a"
+                    },
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_serialnumber",
+                        "isRequired": true,
+                        "id": "119a80da-9e66-478c-b71b-eb3d59762657"
+                      },
+                      "id": "7d9f578e-fd41-4faf-adb5-b87986b9233a"
+                    }
+                  ],
+                  "id": "adc3c729-a02d-4c86-8ef1-3786db22f28a"
+                },
+                {
+                  "cells": [
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_model",
+                        "id": "58456b64-50dc-4c5f-924b-fe6afdce5750"
+                      },
+                      "id": "502e4e19-bf57-4817-97ca-b30426fdf343"
+                    },
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_purchasedate",
+                        "id": "68229cd2-d8be-4608-86a1-95e0ed9a6f1f"
+                      },
+                      "id": "77c1030d-af7a-459f-acff-5de258995662"
+                    }
+                  ],
+                  "id": "bbc59919-c771-4b96-9040-ee1b9434c05b"
+                },
+                {
+                  "cells": [
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_status",
+                        "id": "e87f88db-4581-447b-8ffd-b4b026f0aea0"
+                      },
+                      "id": "94fa7daa-9b5e-429a-8a79-c17728cfa357"
+                    },
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_location",
+                        "id": "7007e670-9173-45f7-9f33-55b042ba2e64"
+                      },
+                      "id": "42285d0a-2a94-49ff-b8cb-44f1e2e09345"
+                    }
+                  ],
+                  "id": "bc1a71f8-6412-4182-b7b9-f54ae37ca368"
+                },
+                {
+                  "cells": [
+                    {
+                      "control": {
+                        "fieldName": "eh_equipment_notes",
+                        "id": "1745ff68-42dc-4231-ba88-e746d9a0abbc"
+                      },
+                      "id": "56c20cee-7a98-41de-945f-c9ccc85175b7"
+                    }
+                  ],
+                  "id": "dd3a8f21-d3eb-4a07-b0c0-59b279a2a1e4"
+                }
+              ],
+              "id": "807c471e-61e2-4677-aee3-d61e16c48855"
+            },
+            {
+              "name": "section_notes",
+              "label": "Notes",
+              "visible": true,
+              "showLabel": true,
+              "columns": 1,
+              "rows": [
+                {
+                  "cells": [
+                    {
+                      "control": {
+                        "classId": "06375649-C143-495E-A496-C962E5B4488E",
+                        "fieldName": null,
+                        "label": "Notes",
+                        "showLabel": false,
+                        "parameters": {},
+                        "id": "64b8140c-ecaa-40ee-a758-7a7751a04afa"
+                      },
+                      "id": "0b7f621a-8767-4c91-b250-08a06f9917ed"
+                    }
+                  ],
+                  "id": "fe11f3e1-7ded-4fb7-826f-499c647759b9"
+                }
+              ],
+              "id": "f19f246a-3eb8-4864-9e09-325c13ce9c73"
+            }
+          ],
+          "id": "1aca55e8-1bed-4aa3-9781-07fcdee8437a"
+        }
+      ],
+      "id": "9947f479-6acf-4aa3-9a67-1a4ceebf332a"
+    }
+  ],
+  "bag": {
+    "a": [],
+    "c": [
+      {
+        "i": 1,
+        "node": {
+          "n": "header",
+          "a": [
+            [
+              "id",
+              "{2579a9a9-95dc-45a7-8901-30a19eadf936}"
+            ],
+            [
+              "celllabelposition",
+              "Top"
+            ],
+            [
+              "columns",
+              "111"
+            ],
+            [
+              "labelwidth",
+              "115"
+            ],
+            [
+              "celllabelalignment",
+              "Left"
+            ]
+          ],
+          "c": [
+            {
+              "n": "rows",
+              "a": [],
+              "c": [
+                {
+                  "n": "row",
+                  "a": [],
+                  "c": [
+                    {
+                      "n": "cell",
+                      "a": [
+                        [
+                          "id",
+                          "{639c0d35-5c6f-4fee-887f-1181fec6c61e}"
+                        ],
+                        [
+                          "showlabel",
+                          "false"
+                        ]
+                      ],
+                      "c": [
+                        {
+                          "n": "labels",
+                          "a": [],
+                          "c": [
+                            {
+                              "n": "label",
+                              "a": [
+                                [
+                                  "description",
+                                  ""
+                                ],
+                                [
+                                  "languagecode",
+                                  "1033"
+                                ]
+                              ],
+                              "c": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "n": "cell",
+                      "a": [
+                        [
+                          "id",
+                          "{37cbfad2-6d61-4915-af64-08905a3fafad}"
+                        ],
+                        [
+                          "showlabel",
+                          "false"
+                        ]
+                      ],
+                      "c": [
+                        {
+                          "n": "labels",
+                          "a": [],
+                          "c": [
+                            {
+                              "n": "label",
+                              "a": [
+                                [
+                                  "description",
+                                  ""
+                                ],
+                                [
+                                  "languagecode",
+                                  "1033"
+                                ]
+                              ],
+                              "c": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "n": "cell",
+                      "a": [
+                        [
+                          "id",
+                          "{330800db-1b21-4cf9-859e-01c8d53da1b2}"
+                        ],
+                        [
+                          "showlabel",
+                          "false"
+                        ]
+                      ],
+                      "c": [
+                        {
+                          "n": "labels",
+                          "a": [],
+                          "c": [
+                            {
+                              "n": "label",
+                              "a": [
+                                [
+                                  "description",
+                                  ""
+                                ],
+                                [
+                                  "languagecode",
+                                  "1033"
+                                ]
+                              ],
+                              "c": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "i": 2,
+        "node": {
+          "n": "footer",
+          "a": [
+            [
+              "id",
+              "{f407afd5-5d0c-4566-97b6-ed179bb61401}"
+            ],
+            [
+              "celllabelposition",
+              "Top"
+            ],
+            [
+              "columns",
+              "111"
+            ],
+            [
+              "labelwidth",
+              "115"
+            ],
+            [
+              "celllabelalignment",
+              "Left"
+            ]
+          ],
+          "c": [
+            {
+              "n": "rows",
+              "a": [],
+              "c": [
+                {
+                  "n": "row",
+                  "a": [],
+                  "c": [
+                    {
+                      "n": "cell",
+                      "a": [
+                        [
+                          "id",
+                          "{e8a0f0d3-9616-4263-862f-031402a55822}"
+                        ],
+                        [
+                          "showlabel",
+                          "false"
+                        ]
+                      ],
+                      "c": [
+                        {
+                          "n": "labels",
+                          "a": [],
+                          "c": [
+                            {
+                              "n": "label",
+                              "a": [
+                                [
+                                  "description",
+                                  ""
+                                ],
+                                [
+                                  "languagecode",
+                                  "1033"
+                                ]
+                              ],
+                              "c": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "n": "cell",
+                      "a": [
+                        [
+                          "id",
+                          "{c0f823fc-28f1-49da-955a-8fa3602129bb}"
+                        ],
+                        [
+                          "showlabel",
+                          "false"
+                        ]
+                      ],
+                      "c": [
+                        {
+                          "n": "labels",
+                          "a": [],
+                          "c": [
+                            {
+                              "n": "label",
+                              "a": [
+                                [
+                                  "description",
+                                  ""
+                                ],
+                                [
+                                  "languagecode",
+                                  "1033"
+                                ]
+                              ],
+                              "c": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "n": "cell",
+                      "a": [
+                        [
+                          "id",
+                          "{a4827955-7c6b-44ce-9d59-37c22a368f46}"
+                        ],
+                        [
+                          "showlabel",
+                          "false"
+                        ]
+                      ],
+                      "c": [
+                        {
+                          "n": "labels",
+                          "a": [],
+                          "c": [
+                            {
+                              "n": "label",
+                              "a": [
+                                [
+                                  "description",
+                                  ""
+                                ],
+                                [
+                                  "languagecode",
+                                  "1033"
+                                ]
+                              ],
+                              "c": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "i": 3,
+        "node": {
+          "n": "DisplayConditions",
+          "a": [
+            [
+              "Order",
+              "0"
+            ],
+            [
+              "FallbackForm",
+              "true"
+            ]
+          ],
+          "c": [
+            {
+              "n": "Everyone",
+              "a": [],
+              "c": []
+            }
+          ]
+        }
+      }
+    ],
+    "w": {
+      "n": "tabs",
+      "a": [],
+      "c": []
+    }
+  }
+}
